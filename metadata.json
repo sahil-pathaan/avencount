@@ -1,0 +1,5 @@
+{
+  "name": "AvenCount",
+  "description": "AvenCount is a modern, responsive multi-calculator web application featuring a variety of calculators for general, finance, health, and date/time purposes, including a smart query calculator powered by Gemini.",
+  "requestFramePermissions": []
+}
